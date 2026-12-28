@@ -1,0 +1,7217 @@
+[
+  {
+    "id": 3014,
+    "longitude": 47.16759795342178,
+    "latitude": -15.993573035119285,
+    "height_m": 8.0,
+    "crown_diameter_m": 17.186959427966244,
+    "crown_area_m2": 232.00000000000003,
+    "ground_elevation_m": 56.17900848388672,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3323,
+    "longitude": 47.1660088739271,
+    "latitude": -15.993462570581084,
+    "height_m": 7.0,
+    "crown_diameter_m": 18.47236308621676,
+    "crown_area_m2": 267.99999999999994,
+    "ground_elevation_m": 55.83915710449219,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3381,
+    "longitude": 47.166527791973614,
+    "latitude": -15.992210522977798,
+    "height_m": 7.0,
+    "crown_diameter_m": 25.65667251667837,
+    "crown_area_m2": 517.0000000000001,
+    "ground_elevation_m": 55.840667724609375,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3508,
+    "longitude": 47.16699244338141,
+    "latitude": -15.993723700753407,
+    "height_m": 6.0,
+    "crown_diameter_m": 13.86575534383214,
+    "crown_area_m2": 150.99999999999997,
+    "ground_elevation_m": 56.066532135009766,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3514,
+    "longitude": 47.16598192599223,
+    "latitude": -15.993562226144727,
+    "height_m": 6.0,
+    "crown_diameter_m": 15.26443044094783,
+    "crown_area_m2": 183.0,
+    "ground_elevation_m": 55.838592529296875,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3607,
+    "longitude": 47.16732691294988,
+    "latitude": -15.993557699300036,
+    "height_m": 6.0,
+    "crown_diameter_m": 17.58969042850512,
+    "crown_area_m2": 243.00000000000003,
+    "ground_elevation_m": 56.12055969238281,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3676,
+    "longitude": 47.16703028832544,
+    "latitude": -15.993768493574402,
+    "height_m": 6.0,
+    "crown_diameter_m": 9.965574970333758,
+    "crown_area_m2": 78.0,
+    "ground_elevation_m": 56.079566955566406,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3697,
+    "longitude": 47.16742993969862,
+    "latitude": -15.993583764800729,
+    "height_m": 6.0,
+    "crown_diameter_m": 10.645107772184812,
+    "crown_area_m2": 89.0,
+    "ground_elevation_m": 56.14308166503906,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3756,
+    "longitude": 47.16615567807622,
+    "latitude": -15.993217148382257,
+    "height_m": 6.0,
+    "crown_diameter_m": 12.964089628857149,
+    "crown_area_m2": 132.0,
+    "ground_elevation_m": 55.8424186706543,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3804,
+    "longitude": 47.166531211398485,
+    "latitude": -15.994261410771077,
+    "height_m": 6.0,
+    "crown_diameter_m": 12.716187407449045,
+    "crown_area_m2": 127.0,
+    "ground_elevation_m": 56.01694107055664,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3809,
+    "longitude": 47.166798830686275,
+    "latitude": -15.992225860039378,
+    "height_m": 6.0,
+    "crown_diameter_m": 13.303394180365686,
+    "crown_area_m2": 138.99999999999997,
+    "ground_elevation_m": 55.90829086303711,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3912,
+    "longitude": 47.16629226637146,
+    "latitude": -15.992890514995013,
+    "height_m": 5.0,
+    "crown_diameter_m": 10.403141895720198,
+    "crown_area_m2": 85.0,
+    "ground_elevation_m": 55.84394836425781,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3932,
+    "longitude": 47.16617406984729,
+    "latitude": -15.99405720880919,
+    "height_m": 5.0,
+    "crown_diameter_m": 13.207339536360731,
+    "crown_area_m2": 137.0,
+    "ground_elevation_m": 55.926979064941406,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3935,
+    "longitude": 47.166110241801206,
+    "latitude": -15.992467709515735,
+    "height_m": 5.0,
+    "crown_diameter_m": 16.312788383647018,
+    "crown_area_m2": 209.00000000000006,
+    "ground_elevation_m": 55.76402282714844,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3939,
+    "longitude": 47.16697911995419,
+    "latitude": -15.994220754455196,
+    "height_m": 5.0,
+    "crown_diameter_m": 13.110581167104948,
+    "crown_area_m2": 134.99999999999997,
+    "ground_elevation_m": 56.097503662109375,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3942,
+    "longitude": 47.1659159620884,
+    "latitude": -15.992641330939147,
+    "height_m": 5.0,
+    "crown_diameter_m": 10.217907939900583,
+    "crown_area_m2": 82.00000000000001,
+    "ground_elevation_m": 55.733394622802734,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3972,
+    "longitude": 47.16749541364443,
+    "latitude": -15.993592139262548,
+    "height_m": 5.0,
+    "crown_diameter_m": 9.440697438826296,
+    "crown_area_m2": 70.0,
+    "ground_elevation_m": 56.1624641418457,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 3977,
+    "longitude": 47.16624674196367,
+    "latitude": -15.993866743256802,
+    "height_m": 5.0,
+    "crown_diameter_m": 14.96964127403822,
+    "crown_area_m2": 176.0,
+    "ground_elevation_m": 55.9274787902832,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4060,
+    "longitude": 47.165924721005105,
+    "latitude": -15.993454383933095,
+    "height_m": 5.0,
+    "crown_diameter_m": 12.153015559492998,
+    "crown_area_m2": 116.00000000000001,
+    "ground_elevation_m": 55.814884185791016,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4079,
+    "longitude": 47.16629285039453,
+    "latitude": -15.9929447185152,
+    "height_m": 5.0,
+    "crown_diameter_m": 12.6156626101008,
+    "crown_area_m2": 125.0,
+    "ground_elevation_m": 55.848026275634766,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4136,
+    "longitude": 47.16593736958543,
+    "latitude": -15.993761443127413,
+    "height_m": 5.0,
+    "crown_diameter_m": 17.14987856615383,
+    "crown_area_m2": 231.0,
+    "ground_elevation_m": 55.847747802734375,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4205,
+    "longitude": 47.166280017130845,
+    "latitude": -15.99435429241959,
+    "height_m": 5.0,
+    "crown_diameter_m": 11.283791670955125,
+    "crown_area_m2": 99.99999999999999,
+    "ground_elevation_m": 55.97236251831055,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4206,
+    "longitude": 47.166338282409974,
+    "latitude": -15.992826806789346,
+    "height_m": 5.0,
+    "crown_diameter_m": 13.446189622059965,
+    "crown_area_m2": 142.0,
+    "ground_elevation_m": 55.85041809082031,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4234,
+    "longitude": 47.16671506770471,
+    "latitude": -15.992253809312505,
+    "height_m": 5.0,
+    "crown_diameter_m": 10.881694613449236,
+    "crown_area_m2": 92.99999999999999,
+    "ground_elevation_m": 55.88916015625,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4241,
+    "longitude": 47.16670796735507,
+    "latitude": -15.992461683593774,
+    "height_m": 5.0,
+    "crown_diameter_m": 12.565098628628435,
+    "crown_area_m2": 124.0,
+    "ground_elevation_m": 55.906436920166016,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4248,
+    "longitude": 47.167189352279266,
+    "latitude": -15.993793994036444,
+    "height_m": 5.0,
+    "crown_diameter_m": 10.823032759612019,
+    "crown_area_m2": 91.99999999999999,
+    "ground_elevation_m": 56.107994079589844,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4307,
+    "longitude": 47.166454731164286,
+    "latitude": -15.99236485286774,
+    "height_m": 4.0,
+    "crown_diameter_m": 13.680870333281758,
+    "crown_area_m2": 147.0,
+    "ground_elevation_m": 55.84046173095703,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4361,
+    "longitude": 47.16642836757667,
+    "latitude": -15.99251871196879,
+    "height_m": 4.0,
+    "crown_diameter_m": 17.26088217525478,
+    "crown_area_m2": 234.00000000000003,
+    "ground_elevation_m": 55.84449005126953,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4410,
+    "longitude": 47.166259478548106,
+    "latitude": -15.992448135349603,
+    "height_m": 4.0,
+    "crown_diameter_m": 19.314740138231286,
+    "crown_area_m2": 293.00000000000006,
+    "ground_elevation_m": 55.79287338256836,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4420,
+    "longitude": 47.16703282011648,
+    "latitude": -15.99400337535884,
+    "height_m": 4.0,
+    "crown_diameter_m": 8.812923024107548,
+    "crown_area_m2": 60.99999999999999,
+    "ground_elevation_m": 56.09732437133789,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4516,
+    "longitude": 47.167024162227406,
+    "latitude": -15.994066706952525,
+    "height_m": 4.0,
+    "crown_diameter_m": 8.136857890256438,
+    "crown_area_m2": 51.99999999999999,
+    "ground_elevation_m": 56.09175109863281,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4552,
+    "longitude": 47.16718837845162,
+    "latitude": -15.993703654896876,
+    "height_m": 4.0,
+    "crown_diameter_m": 8.214724333230155,
+    "crown_area_m2": 52.99999999999999,
+    "ground_elevation_m": 56.101295471191406,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4616,
+    "longitude": 47.16610986112475,
+    "latitude": -15.994166274918372,
+    "height_m": 4.0,
+    "crown_diameter_m": 9.574614729634384,
+    "crown_area_m2": 71.99999999999999,
+    "ground_elevation_m": 55.927120208740234,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4628,
+    "longitude": 47.16623068151259,
+    "latitude": -15.992376146426494,
+    "height_m": 4.0,
+    "crown_diameter_m": 8.667244841319219,
+    "crown_area_m2": 59.00000000000001,
+    "ground_elevation_m": 55.78888702392578,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4639,
+    "longitude": 47.16587957736704,
+    "latitude": -15.992732046701432,
+    "height_m": 4.0,
+    "crown_diameter_m": 7.735777827895049,
+    "crown_area_m2": 47.0,
+    "ground_elevation_m": 55.73154830932617,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 0.8600000143051147
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.6700000166893005
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 0.7799999713897705
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.47999998927116394
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.5799999833106995
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.38999998569488525
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.38999998569488525
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4702,
+    "longitude": 47.167006262177125,
+    "latitude": -15.994139166651625,
+    "height_m": 4.0,
+    "crown_diameter_m": 5.970821321441846,
+    "crown_area_m2": 28.000000000000004,
+    "ground_elevation_m": 56.09907913208008,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  },
+  {
+    "id": 4778,
+    "longitude": 47.166493549137144,
+    "latitude": -15.992499985027289,
+    "height_m": 4.0,
+    "crown_diameter_m": 8.51907589177983,
+    "crown_area_m2": 57.000000000000014,
+    "ground_elevation_m": 55.85164260864258,
+    "protected_area": "Ankarafantsika National Park",
+    "detection_confidence": "Not validated",
+    "data_source": "DINOv3 CHMv2",
+    "aoh_species": [
+      {
+        "taxon_id": "128085779",
+        "species": "Calophyllum recedens",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128088209",
+        "species": "Garcinia arenicola",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128095808",
+        "species": "Nectaropetalum eligulatum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128113841",
+        "species": "Bussea perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128249340",
+        "species": "Karomia macrocalyx",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "128254708",
+        "species": "Vitex perrieri",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128258870",
+        "species": "Helmiopsis boivinii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128259235",
+        "species": "Hibiscus thespesianus",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "128417396",
+        "species": "Memecylon boinense",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "128420187",
+        "species": "Noronhia oblanceolata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "129271373",
+        "species": "Coptosperma madagascariense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "173645",
+        "species": "Diospyros torquata",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "32310",
+        "species": "Intsia bijuga",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "36232",
+        "species": "Millettia aurea",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38193",
+        "species": "Dalbergia chlorocarpa",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "38224",
+        "species": "Dalbergia greveana",
+        "fraction": 0.8999999761581421
+      },
+      {
+        "taxon_id": "38256",
+        "species": "Dalbergia mollis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38275",
+        "species": "Dalbergia peltieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38277",
+        "species": "Dalbergia pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "38284",
+        "species": "Dalbergia purpurascens",
+        "fraction": 1.0
+      },
+      {
+        "taxon_id": "38293",
+        "species": "Dalbergia tricolor",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "58388774",
+        "species": "Capurodendron pervillei",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523569",
+        "species": "Xylopia bemarivensis",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "65523618",
+        "species": "Moringa hildebrandtii",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "68002404",
+        "species": "Hymenodictyon glabrum",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002584",
+        "species": "Tsoala tubiflora",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "68002613",
+        "species": "Prockiopsis hildebrandtii",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69221977",
+        "species": "Perrierodendron boinense",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222011",
+        "species": "Nesogordonia stylosa",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222034",
+        "species": "Xyloolaena perrieri",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69222058",
+        "species": "Indigofera dionaeifolia",
+        "fraction": 0.6200000047683716
+      },
+      {
+        "taxon_id": "69222268",
+        "species": "Mediusella arenaria",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "69292036",
+        "species": "Vepris arenicola",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "69292048",
+        "species": "Rhodocolea telfairiae",
+        "fraction": 0.4000000059604645
+      },
+      {
+        "taxon_id": "70102130",
+        "species": "Lasiosiphon gilbertae",
+        "fraction": 0.2800000011920929
+      },
+      {
+        "taxon_id": "70102390",
+        "species": "Tricalysia madagascariensis",
+        "fraction": 0.2800000011920929
+      }
+    ],
+    "aoh_species_count": 36
+  }
+]
