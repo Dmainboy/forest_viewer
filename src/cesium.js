@@ -1,4 +1,4 @@
-import "cesium/Build/Cesium/Widgets/widgets.css";
+﻿import "cesium/Build/Cesium/Widgets/widgets.css";
 import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 
@@ -31,7 +31,7 @@ const response = await fetch("/cesium_trees.json");
 const data = await response.json();
 
 // Calculate the original GLB model height
-const gltf = await new GLTFLoader().loadAsync("/tree_fixed.glb");
+const gltf = await new GLTFLoader().loadAsync("https://pub-103138d8ecdf4688a27c36dc45445a48.r2.dev/tree_fixed.glb");
 gltf.scene.updateMatrixWorld(true);
 
 const bounds = new THREE.Box3().setFromObject(gltf.scene);
@@ -78,7 +78,7 @@ data.trees.forEach((tree, i) => {
             new Cesium.HeadingPitchRoll(i * 2.39996, 0, 0)
         ),
       model: {
-    uri: "/tree_fixed.glb",
+    uri: "https://pub-103138d8ecdf4688a27c36dc45445a48.r2.dev/tree_fixed.glb",
     scale: scale,
     incrementallyLoadTextures: false,
     shadows: Cesium.ShadowMode.ENABLED,

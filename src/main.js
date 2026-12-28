@@ -1,4 +1,4 @@
-import * as THREE from "three";
+﻿import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { Sky } from "three/addons/objects/Sky.js";
@@ -187,7 +187,7 @@ groundMesh.receiveShadow = true;
 scene.add(groundMesh);
 
 // Load corrected representative tree model
-const gltf = await new GLTFLoader().loadAsync("/tree_fixed.glb");
+const gltf = await new GLTFLoader().loadAsync("https://pub-103138d8ecdf4688a27c36dc45445a48.r2.dev/tree_fixed.glb");
 const model = gltf.scene;
 
 model.updateMatrixWorld(true);
@@ -400,7 +400,7 @@ renderer.domElement.addEventListener("pointerup", event => {
 
     // Display tree measurements
     panel.textContent = `
-🌳 CANDIDATE TREE ${tree.id}
+ðŸŒ³ CANDIDATE TREE ${tree.id}
 
 ${tree.protected_area}
 
@@ -411,7 +411,7 @@ Longitude: ${tree.longitude.toFixed(6)}
 STRUCTURAL CHARACTERISTICS
 Estimated height: ${tree.height_m.toFixed(2)} m
 Crown diameter: ${tree.crown_diameter_m.toFixed(2)} m
-Crown area: ${tree.crown_area_m2.toFixed(2)} m²
+Crown area: ${tree.crown_area_m2.toFixed(2)} mÂ²
 Estimated ground elevation: ${ground}
 
 DETECTION INFORMATION
